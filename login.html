@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<script>
+  // Force logout when opening login page
+  localStorage.removeItem("authToken");
+</script>
+
+<div class="main" style="margin-left:0; max-width:400px; margin:80px auto;">
+  <div class="card">
+    <h2>Admin Login</h2>
+    <p>MADARSA FAIZ US SALEHEEN</p>
+
+    <form onsubmit="login(event)">
+      <div class="form-group">
+        <label>Username</label>
+        <input type="text" id="adminUsername" placeholder="Enter username" required>
+      </div>
+
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" id="adminPassword" placeholder="Enter password" required>
+      </div>
+
+      <button class="btn" type="submit">Login</button>
+    </form>
+
+    <p id="loginError" style="color:red;"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

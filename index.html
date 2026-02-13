@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Madarsa Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+  <h2>MADARSA<br><small>FAIZ US SALEHEEN</small></h2>
+  <a href="index.html">Dashboard</a>
+  <a href="students.html">Students</a>
+  <a href="teachers.html">Teachers</a>
+  <a href="change-password.html">Change Password</a>
+  <a href="#" onclick="logout()">Logout</a>
+  <a href="change-password.html">Change Password</a>
+
+</div>
+
+<div class="main">
+  <div class="header">
+    <h1>MADARSA FAIZ US SALEHEEN</h1>
+    <p>Management Dashboard</p>
+  </div>
+
+  <div class="card">
+  <h2>📊 Live Statistics</h2>
+  <p><strong>Total Students:</strong> <span id="totalStudents">0</span></p>
+  <p><strong>Total Teachers:</strong> <span id="totalTeachers">0</span></p>
+
+  <hr>
+
+  <h3>💾 Backup & Restore</h3>
+
+  <button class="btn" onclick="exportBackup()">⬇️ Export Backup</button>
+
+  <br><br>
+
+  <input type="file" id="importFile" />
+  <button class="btn" onclick="importBackup()">⬆️ Import Backup</button>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>

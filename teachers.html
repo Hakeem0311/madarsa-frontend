@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Teachers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+  <h2>Madarsa</h2>
+  <a href="index.html">Dashboard</a>
+  <a href="students.html">Students</a>
+  <a href="teachers.html">Teachers</a>
+  <a href="#" onclick="logout()">Logout</a>
+
+</div>
+
+<div class="main">
+  <div class="header">
+    <h1>Teachers / اساتذہ</h1>
+    <a class="btn" href="add-teacher.html">Add Teacher / نیا استاد</a>
+  </div>
+
+  <div class="card">
+
+    <!-- Search Bar -->
+    <div style="margin-bottom:10px;">
+      <input 
+        type="text" 
+        id="teacherSearch" 
+        placeholder="Search teachers..." 
+        onkeyup="searchTeachers()" 
+        style="padding:8px; width:300px;">
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Phone</th>
+          <th>Salary</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="teachersTable"></tbody>
+    </table>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add Student</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+  <h2>Madarsa</h2>
+  <a href="index.html">Dashboard</a>
+  <a href="students.html">Students</a>
+  <a href="teachers.html">Teachers</a>
+</div>
+
+<div class="main">
+  <div class="header">
+    <h1>Add Student / نیا طالب علم</h1>
+  </div>
+
+  <div class="card">
+    <form onsubmit="addStudent(event)">
+
+      <div class="form-group">
+        <label>Student Name</label>
+        <input type="text" id="studentName" required>
+      </div>
+
+      <div class="form-group">
+        <label>Father Name</label>
+        <input type="text" id="fatherName" required>
+      </div>
+
+      <div class="form-group">
+        <label>Aadhar Number</label>
+        <input type="text" id="aadhar">
+      </div>
+
+      <div class="form-group">
+        <label>Date of Birth</label>
+        <input type="date" id="dob">
+      </div>
+
+      <div class="form-group">
+        <label>Class</label>
+        <select id="studentClass">
+          <option>Eidadiya</option>
+          <option>Arabi Awwal</option>
+          <option>Arabi Duwwam</option>
+          <option>Arabi Suwwam</option>
+          <option>Arabi Charum</option>
+          <option>Arabi Panjum</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Phone</label>
+        <input type="text" id="phone">
+      </div>
+
+      <div class="form-group">
+        <label>Hifz Status</label>
+        <select id="hifzStatus">
+          <option>Not Started</option>
+          <option>In Progress</option>
+          <option>Completed</option>
+        </select>
+      </div>
+
+      <button class="btn" type="submit">Save Student</button>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
